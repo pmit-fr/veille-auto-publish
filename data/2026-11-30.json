@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "date_key": "2026-11-30",
+  "page_date": "2026-11-30",
+  "items": [
+    {
+      "category": "autres_outils",
+      "product": "Synology DSM / BeeStation",
+      "criticality": "critique",
+      "impact": "Un pirate peut lire et modifier des fichiers ou bloquer nos NAS Synology ; la mise à jour existe maintenant aussi pour les NAS en DSM 7.2 et 7.1.",
+      "technical_detail": "Synology-SA-26:21 — CVE-2026-120382, CVSS 9.8, injection d'arguments dans l'API OAuth. Statut « Resolved ». Versions corrigées : DSM 7.4.1-90080-2, 7.3.2-86009-6, 7.2.2-72806-11, 7.2.1-69057-14 (7.3.2 recommandée), 7.1.1-42962-10, BeeStation OS 1.5.6-68000. Contournement : désactiver le paquet OAuth Service. Le rapport hebdo du 27/11 indiquait encore « Ongoing » pour 7.2.x/7.1/BeeStation.",
+      "source": "Synology PSIRT",
+      "date": "publié 19/11/2026,…",
+      "url": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_21"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft Entra Connect Health",
+      "criticality": "important",
+      "impact": "Des pirates ont pu lire les adresses e-mail de nos contacts techniques Microsoft et des infos sur notre compte, ce qui facilite des e-mails de phishing ciblés.",
+      "technical_detail": "Faille côté service dans l'API Microsoft Entra Connect Health, exploitée selon la notification Microsoft (Azure Service Health). Pas de CVE ni d'avis public. Présente du 23/07 au 09/11/2026, corrigée côté serveur le 19/11 ; aucune action logicielle. Exposés : e-mails des contacts techniques, ID et nom du tenant, domaine initial, pays, niveau de licence Entra, état et date de synchro. Non exposés : mots de passe, hashes, jetons, clés. Recommandé : MFA résistant au phishing pour les contacts admins, script PowerShell lecture seule de Microsoft (GitHub AzureAD/EntraIDGovernance, dossier ConnectH…",
+      "source": "Help Net Security",
+      "date": "23/11/2026 (repris…",
+      "url": "https://www.helpnetsecurity.com/2026/11/23/microsoft-entra-connect-health-vulnerability-tenant-data/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Synology DSM / BeeStation",
+      "criticality": "important",
+      "impact": "Une faille du serveur web intégré peut permettre de prendre le contrôle complet du NAS ; les correctifs sont disponibles pour nos versions de DSM.",
+      "technical_detail": "Synology-SA-26:20 « NGINX2Root » — CVE-2026-123007, CVSS 8.1, écriture hors limites dans NGINX HTTP/2 (F5 K000163926). Statut « Ongoing » (seul DSM Enterprise 1.0 reste sans correctif). Versions corrigées : mêmes versions DSM/BeeStation que SA-26:21, APM 2.0.2-88107. Contournement : désactiver HTTP/2 (Panneau de configuration > Réseau > Connectivité).",
+      "source": "Synology PSIRT",
+      "date": "publié 19/11/2026,…",
+      "url": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_20"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Azure API Management",
+      "criticality": "info",
+      "impact": "Une faille du service Azure API Management a permis de voler des mots de passe et clés d'accès chez certains clients ; cela ne nous concerne que si nous utilisons ce service.",
+      "technical_detail": "Tiers Classic uniquement (v2 non affectés). Découverte le 18/11, corrigée le 19/11, pas de CVE. Exploitée : victimes en Norvège dont Equinor et Skagerak Energi (confirmé par la NSM). Le correctif n'invalide pas les secrets déjà volés : rotation de tous les secrets et named values, runtime ≥ 0.52.31936 ou ≥ 0.53.31938. Rattrapage.",
+      "source": "Help Net Security",
+      "date": "24/11/2026",
+      "url": "https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 (menace ARTEX)",
+      "criticality": "info",
+      "impact": "Des groupes de pirates, dont certains liés à des États, utilisent un outil d'IA qui automatise les attaques, y compris des campagnes massives pour deviner des mots de passe Microsoft 365.",
+      "technical_detail": "Framework open-source de pentest piloté par LLM (GitHub, juillet 2026). Microsoft cite Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon et Salt Typhoon. Un password spray de Storm-0940 contre M365 : plus de 151 000 échecs de connexion, accès privilégié en moins de 3 h. Pas de CVE. Billet Microsoft du 29/11 : « Defending against ARTEX with Microsoft Perception ».",
+      "source": "Help Net Security / Microsoft Security blog",
+      "date": "27/11/2026 et 29/11…",
+      "url": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/"
+    },
+    {
+      "category": "gestion_parc",
+      "product": "NinjaOne",
+      "criticality": "info",
+      "impact": "La console NinjaOne Europe peut être perturbée dans la nuit du 2 au 3 décembre pendant une maintenance programmée.",
+      "technical_detail": "« Infrastructure Maintenance - EU » le 02/12/2026, 14:00–22:00 CST, soit 21:00 le 02/12 à 05:00 le 03/12 (heure de Paris). Impact non précisé. Autres régions : US2 et OC le 01/12, NA le 02/12, CA le 03/12. Aucun incident signalé du 26 au 29/11.",
+      "source": "NinjaOne Status",
+      "date": "publié 27/11/2026",
+      "url": "https://status.ninjaone.com/incidents/rm6t2pmjsjs5"
+    }
+  ]
+}

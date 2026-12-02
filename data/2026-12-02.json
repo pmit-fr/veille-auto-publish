@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-02",
+  "page_date": "2026-12-02",
+  "items": [
+    {
+      "category": "sauvegarde",
+      "product": "Veeam Backup & Replication",
+      "criticality": "critique",
+      "impact": "Plusieurs failles graves permettent de prendre le contrôle du serveur de sauvegarde Veeam ; elles sont corrigées uniquement si Veeam est à jour.",
+      "technical_detail": "Veeam a ajouté le 01/12 à KB4948 des CVE déjà corrigées dans VBR 13.1.2. CVSS v4 critiques listées : CVE-2026-108144 (9.5, Backup Admin sans authentification si enregistrement Enterprise Manager en attente, Windows), CVE-2026-108145 (9.4, Backup Operator → exécution de commandes), CVE-2026-93027 (9.4, correctif incomplet de CVE-2026-21670, root via identifiants SSH stockés), CVE-2026-93025 (9.4, Backup Viewer récupère les identifiants), CVE-2026-105479 (9.3, root sur VBR Linux/VSA), CVE-2026-108142 (9.1, déjà signalée le 30/10) + plusieurs « High » (8.6 → 7.1). Affecté : VBR ≤ 13.1.1.18, ≤ 13…",
+      "source": "Veeam KB4948",
+      "date": "01/12/2026 (mise à…",
+      "url": "https://www.veeam.com/kb4948"
+    },
+    {
+      "category": "gestion_parc",
+      "product": "NinjaOne",
+      "criticality": "info",
+      "impact": "La console NinjaOne pourra être perturbée cette nuit pendant une opération de maintenance prévue.",
+      "technical_detail": "Fenêtre annoncée : 02/12/2026 21:00 → 03/12/2026 05:00 (heure de Paris), instance EU. Rappel d'un élément déjà signalé le 01/12.",
+      "source": "NinjaOne Status",
+      "date": "02/12/2026",
+      "url": "https://status.ninjaone.com"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Samba",
+      "criticality": "info",
+      "impact": "Une faille dans Samba, le logiciel de partage de fichiers réseau, peut permettre d'altérer des données.",
+      "technical_detail": "CVE-2026-120377 — risque : atteinte à l'intégrité des données. Versions antérieures à 4.25.2. Bulletin éditeur : Samba Bug 16169 (30/11/2026). Aucune exploitation mentionnée. Aucun avis Synology lié publié à ce jour.",
+      "source": "CERT-FR CERTFR-2026-AVI-1650",
+      "date": "01/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/"
+    }
+  ]
+}

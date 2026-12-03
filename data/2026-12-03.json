@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-03",
+  "page_date": "2026-12-03",
+  "items": [
+    {
+      "category": "sauvegarde",
+      "product": "Veeam Service Provider Console",
+      "criticality": "critique",
+      "impact": "Des pirates exploiteraient des failles de la console Veeam pour prestataires afin de voler des identifiants et prendre la main sur le serveur de gestion.",
+      "technical_detail": "CVE-2026-58073 (CVSS v4 9.5, usurpation d'agent et vol d'identifiants sans authentification) et CVE-2026-58072 (CVSS v4 9.0, écriture de fichiers arbitraire pouvant mener à une exécution de code). Concerne Veeam Service Provider Console ≤ 9.2.1.33875 (toutes les builds 9) ; corrigé en 9.3.0.35057 (KB4893, publié le 04/08/2026). L'avis canadien vise aussi Veeam ONE ≤ 13.1.0.7034 (KB4892). Le Centre canadien indique « open-source reporting » d'une exploitation ; Veeam (KB4893) ne mentionne pas d'exploitation. Veeam Backup & Replication n'est pas cité dans cet avis. ⚠️ NON CONFIRMÉ — source uniq…",
+      "source": "Centre canadien pour la cybersécurité (AV26-777)",
+      "date": "02/12/2026",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777"
+    },
+    {
+      "category": "autres_outils",
+      "product": "NAS Synology (Secure SignIn Service)",
+      "criticality": "important",
+      "impact": "Un utilisateur connecté au NAS peut lire ou modifier n'importe quel fichier et faire planter le service de connexion sécurisée.",
+      "technical_detail": "CVE-2026-13637 (CVSS 3.1 8.5, débordement de pile), CVE-2026-141947 (5.4, absence d'authentification sur une fonction critique), CVE-2026-13615 (4.3). Paquet Secure SignIn Service pour DSM 7.2 / 7.3 / 7.4 ; corrigé en 1.1.7-0455 ou supérieur. Sévérité Synology : Moderate. Aucune mesure de contournement. Exploitation non signalée.",
+      "source": "Synology Product Security Advisory (SA-26:23)",
+      "date": "02/12/2026",
+      "url": "https://www.synology.com/security/advisory/Synology_SA_26_23"
+    },
+    {
+      "category": "autres_outils",
+      "product": "OpenSSL",
+      "criticality": "info",
+      "impact": "Des failles dans une brique de chiffrement très répandue peuvent permettre de bloquer un service à distance ou de contourner certaines protections.",
+      "technical_detail": "CVE-2026-120665, -120666, -120667, -123780. OpenSSL 3.5.x < 3.5.10, 4.0.x < 4.0.4, 4.1.x < 4.1.1. Risques : déni de service à distance, contournement de politique de sécurité, atteinte à l'intégrité. Bulletin éditeur du 01/12/2026. Pas d'exploitation indiquée.",
+      "source": "CERT-FR (CERTFR-2026-AVI-1656)",
+      "date": "02/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Google Chrome",
+      "criticality": "info",
+      "impact": "Une mise à jour de Chrome (branche longue durée) corrige un grand nombre de failles sur les postes Windows et Mac.",
+      "technical_detail": "Chrome Extended Stable < 156.0.8078.129 pour Windows et Mac. Environ 150 CVE (CVE-2026-121048 à CVE-2026-141906). Risque « non spécifié par l'éditeur ». Pas d'exploitation indiquée. Bulletin Google du 01/12/2026.",
+      "source": "CERT-FR (CERTFR-2026-AVI-1653)",
+      "date": "02/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Mitel MiCollab",
+      "criticality": "info",
+      "impact": "Nouvelle alerte nationale sur une solution de communication Mitel ; elle ne concerne pas les produits de notre parc.",
+      "technical_detail": "Alerte CERT-FR ouverte le 02/12/2026. Produit Mitel MiCollab, absent du périmètre de l'entreprise. Mentionnée pour exhaustivité des alertes CERT-FR.",
+      "source": "CERT-FR (CERTFR-2026-ALE-018)",
+      "date": "02/12/2026",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/"
+    }
+  ]
+}

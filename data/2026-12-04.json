@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-04",
+  "page_date": "2026-12-04",
+  "items": [
+    {
+      "category": "sauvegarde",
+      "product": "Veeam Service Provider Console",
+      "criticality": "critique",
+      "impact": "Des pirates exploiteraient des failles de la console Veeam pour prestataires afin de voler des identifiants et prendre la main sur le serveur de gestion.",
+      "technical_detail": "CVE-2026-58073 (CVSS v4 9.5, contournement d'authentification) et CVE-2026-58072 (CVSS v4 9.0, traversée de répertoire). Veeam Service Provider Console ≤ 9.2.1.33875 (toutes builds 9) ; corrigé en 9.3.0.35057 (KB4893, 04/08/2026). Field Effect cite la mise à jour du 02/12 de l'avis canadien AV26-777 et la base de vulnérabilités de l'ENISA, qui listerait CVE-2026-58073 comme exploitée depuis le 23/11. Un code d'exploitation public existe depuis août. Veeam Backup & Replication n'est pas concerné par ces deux CVE. ⚠️ NON CONFIRMÉ par Veeam ni CISA — exploitation rapportée par des tiers (CCCS ;…",
+      "source": "Field Effect (relayant CCCS AV26-777 et ENISA)",
+      "date": "03/12/2026",
+      "url": "https://fieldeffect.com/blog/veeam-service-provider-console-vulnerabilities"
+    },
+    {
+      "category": "autres_outils",
+      "product": "TeamViewer",
+      "criticality": "important",
+      "impact": "Des failles dans TeamViewer peuvent permettre de faire exécuter du code ou d'obtenir plus de droits sur les postes où il est installé ; il faut passer à la dernière version.",
+      "technical_detail": "Bulletins TeamViewer TV-2026-1015 et TV-2026-1016. CVE-2026-125689 (CVSS 3 8.8, écriture hors limites, Windows/macOS/Linux), CVE-2026-125688 (8.8, Linux), CVE-2026-125686 (7.8, Windows 15.80→15.83), CVE-2026-111586 (7.5, Linux), CVE-2026-125687 (7.0, Windows). Full Client, Host et Portable < 15.84 ; corrigé en 15.84. Branches héritées : 15.64.x Windows 7/8 (15.64.9 selon CCCS, 15.64.11 selon SecurityOnline), 14.7.48879, 13.2.x. Service ITbrain Backup < 26.11.1. Aucune exploitation constatée.",
+      "source": "Centre canadien pour la cybersécurité (AV26-1229) + SecurityOnline",
+      "date": "03/12/2026",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229"
+    },
+    {
+      "category": "reseau_securite",
+      "product": "pfSense / FreeBSD",
+      "criticality": "info",
+      "impact": "Une faille du système FreeBSD, sur lequel repose pfSense, permet à un utilisateur déjà présent sur la machine d'obtenir plus de droits.",
+      "technical_detail": "CVE-2026-127757, élévation de privilèges. Bulletin éditeur FreeBSD-SA-26:99 du 02/12/2026. Versions : « toutes versions sans le dernier correctif de sécurité » (CERT-FR). Pas de CVSS ni d'exploitation indiqués. Aucun avis Netgate/pfSense correspondant publié à la date de consultation.",
+      "source": "CERT-FR (CERTFR-2026-AVI-1665)",
+      "date": "03/12/2026",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft Security (Defender, Entra, Intune)",
+      "criticality": "info",
+      "impact": "Microsoft présente ses nouveautés sécurité du mois, surtout des fonctions en préversion annoncées à sa conférence Ignite.",
+      "technical_detail": "Récapitulatif mensuel : agents IA de sécurité (triage, investigation, threat intelligence), « vulnerability shielding » et protection des agents IA locaux dans Defender, conformité et audits CIS dans Intune, Entra Agent ID et pare-feu MCP. Fonctionnalités majoritairement en préversion, présentées à Ignite (17-20/11/2026). Aucune vulnérabilité associée.",
+      "source": "Microsoft Security Blog",
+      "date": "03/12/2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Synology Secure SignIn Service",
+      "criticality": "info",
+      "impact": "L'agence nationale relaie la mise à jour Synology signalée hier sur le service de connexion sécurisée des NAS.",
+      "technical_detail": "Relais de Synology-SA-26:23 (02/12/2026). CVE-2026-13615, CVE-2026-13637, CVE-2026-141947. Secure SignIn Service < 1.1.7-0455 pour DSM 7.2 / 7.3 / 7.4. Risques : atteinte à l'intégrité et à la confidentialité, contournement de politique, déni de service. Pas d'exploitation indiquée.",
+      "source": "CERT-FR (CERTFR-2026-AVI-1660)",
+      "date": "03/12/2026",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/"
+    }
+  ]
+}

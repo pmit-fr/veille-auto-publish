@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-07",
+  "page_date": "2026-12-07",
+  "items": [
+    {
+      "category": "sauvegarde",
+      "product": "Veeam Service Provider Console",
+      "criticality": "critique",
+      "impact": "Des pirates exploitent des failles de la console Veeam pour prestataires afin de voler des identifiants et prendre le contrôle du serveur de gestion ; la mise à jour existe depuis août.",
+      "technical_detail": "CVE-2026-58073 (CVSS v4 9.5, usurpation d'agent sans authentification / vol d'identifiants) et CVE-2026-58072 (CVSS v4 9.0, écriture de fichier arbitraire → exécution de code). Veeam Service Provider Console ≤ 9.2.1.33875 (toutes builds 9) ; corrigé en 9.3.0.35057 (KB4893). Exploitation rapportée par le CCCS (AV26-777, MàJ 02/12) et l'ENISA EUVD (depuis le 23/11). Veeam Backup & Replication non concerné. Pas de contournement disponible. ⚠️ Exploitation non confirmée par Veeam (KB4893 sans mention) ni par CISA — confirmée par l'autorité canadienne.",
+      "source": "BleepingComputer (citant le Centre canadien pour la cybersécurité)",
+      "date": "04/12/2026",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Exchange Server / Outlook on the web",
+      "criticality": "important",
+      "impact": "Un mail piégé ouvert dans le webmail d'un serveur Exchange installé en interne permet à un pirate de lire et d'envoyer des mails à la place de la victime ; nos boîtes Microsoft 365 en ligne ne sont pas concernées.",
+      "technical_detail": "XSS dans Outlook on the web (OWA), « Exploitation has been detected » (Microsoft). CVSS 3.1 9.3 selon Cyber Press (07/12). Exchange Online : non impacté. Concerné : Exchange Server Subscription Edition (toutes versions) ; Exchange 2016/2019 hors support, considérés « vulnérables de façon permanente ». Pas de correctif à ce jour (mise à jour SE annoncée). Atténuation : identique à CVE-2026-42897 (service EM automatique, ou EOMT). Pas de protection sous IE / Edge mode IE.",
+      "source": "Microsoft Exchange Team Blog",
+      "date": "06/12/2026",
+      "url": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Azure API Management",
+      "criticality": "important",
+      "impact": "Une faille activement exploitée dans un service cloud Azure de gestion d'API permet à un pirate de faire des opérations d'administration ; seules les entreprises utilisant ce service doivent changer leurs identifiants exposés.",
+      "technical_detail": "CVE-2026-139934, service Azure API Management (instances « Classic »), élévation de privilèges / autorisation incorrecte. CVSS 9.8 selon TheHackerWire (non indiqué par CERT-FR). Microsoft indique une exploitation active. Correctif appliqué côté Microsoft ; action client recommandée : invalider les identifiants/secrets exposés. Référence : msrc.microsoft.com/update-guide (CVE-2026-139934).",
+      "source": "CERT-FR (CERTFR-2026-AVI-1674) / CISA KEV",
+      "date": "04/12/2026",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Synology Central Management System",
+      "criticality": "important",
+      "impact": "Des failles dans l'outil Synology de gestion centralisée des NAS peuvent permettre de lire ou modifier des données, ou de bloquer le service ; à mettre à jour si ce paquet est installé.",
+      "technical_detail": "Paquet Central Management System (CMS) : < 2.1.5-0744 (DSM 6.2), < 3.1.2-1025 (DSM 7.1), < 3.2.1-1259 (DSM 7.2 / 7.3 / 7.4). CVE-2026-13660, -16549, -18919, -19214, -19215, -19216, -19689, -19690. Risques : atteinte intégrité/confidentialité, déni de service à distance, injection SQL. Pas de CVSS ni d'exploitation indiqués par CERT-FR.",
+      "source": "Synology (Synology-SA-26:24) / CERT-FR (CERTFR-2026-AVI-1673)",
+      "date": "03/12/2026 (CERT-FR…",
+      "url": "https://www.synology.com/security/advisory/Synology_SA_26_24"
+    },
+    {
+      "category": "reseau_securite",
+      "product": "FortiOS / FortiSwitch",
+      "criticality": "info",
+      "impact": "Fortinet a mis à jour un ancien avis de faible gravité sur ses firewalls ; il faut déjà être connecté à l'administration pour l'exploiter.",
+      "technical_detail": "CVE-2026-106175, « Double free in signal handler », composant CLI, attaque authentifiée. Produits : FortiOS, FortiProxy, FortiSwitch (builds 7.6.x listées). Sévérité Low. Aucun nouvel avis Fortinet publié entre le 01/12 et le 06/12. Pas d'exploitation indiquée.",
+      "source": "FortiGuard PSIRT (FG-IR-26-182)",
+      "date": "04/12/2026 (mise à…",
+      "url": "https://www.fortiguard.com/psirt"
+    }
+  ]
+}

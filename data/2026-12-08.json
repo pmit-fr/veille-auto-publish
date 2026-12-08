@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-08",
+  "page_date": "2026-12-08",
+  "items": [
+    {
+      "category": "autres_outils",
+      "product": "TeamViewer",
+      "criticality": "critique",
+      "impact": "Une faille permet à un pirate de prendre le contrôle à distance d'un poste où TeamViewer est installé, sans mot de passe ni action de l'utilisateur ; il faut mettre à jour TeamViewer sur tous les postes.",
+      "technical_detail": "CVE-2026-125690 — chaîne de vulnérabilités, exécution de code à distance, CVSS 3.1 10.0 (AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H). Produits : TeamViewer Remote, Tensor, ONE (DEX, Frontline, Engage non concernés). Corrigé : 15.84.7 (Windows, macOS, Linux — Full, Host, QuickSupport, Portable, Windows ARM) ; legacy 15.64.12 (Win 7/8), 14.7.48883, 13.2.36233 (Win) / 13.2.154024 (macOS) / 13.2.154025 (Linux) ; Android QS 15.84.325 / Host 15.84.326 ; iOS QS 15.84.419. Aucune exploitation connue. Protection côté serveur : les appareils non à jour n'acceptent que des partenaires déjà connectés auparavant…",
+      "source": "TeamViewer Trust Center (TV-2026-1017)",
+      "date": "07/12/2026",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Exchange Server",
+      "criticality": "important",
+      "impact": "L'agence nationale de cybersécurité alerte sur un mail piégé qui, ouvert dans le webmail d'un serveur Exchange installé en interne, permet à un pirate d'agir à la place de l'utilisateur ; nos boîtes Microsoft 365 en ligne ne sont pas concernées.",
+      "technical_detail": "CVE-2026-145693 — XSS dans Outlook Web Access, contournement de la politique de sécurité. Exploitation active (Microsoft). Concerné : Exchange Server Subscription Edition RTM ; Exchange 2016/2019 hors support considérés vulnérables. Pas de correctif à la date de l'alerte (annoncé « prochainement »). Contournement : service Exchange Emergency Mitigation (actif par défaut, mitigation M2) ou script EOMT pour les environnements déconnectés ; vérifier son application. CVSS 3.1 9.3 selon WindowsForum (non indiqué par CERT-FR). ⚠️ NON CONFIRMÉ — source unique : ajout au catalogue CISA KEV le 07/12 (…",
+      "source": "CERT-FR (CERTFR-2026-ALE-019 / AVI-1684)",
+      "date": "07/12/2026",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/"
+    }
+  ]
+}

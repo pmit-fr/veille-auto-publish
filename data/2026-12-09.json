@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-09",
+  "page_date": "2026-12-09",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "Windows (client et serveur)",
+      "criticality": "critique",
+      "impact": "Les mises à jour Microsoft de décembre corrigent une faille qui permet à un pirate de prendre le contrôle à distance de nos serveurs Windows, à commencer par les contrôleurs de domaine, sans mot de passe : il faut installer les mises à jour de décembre sur les serveurs et les postes.",
+      "technical_detail": "CVE-2026-132566 — Windows Kerberos, exécution de code à distance, CVSS 9.8 (CWE-787), sans authentification ni interaction ; non exploitée à ce jour selon SecurityOnline. Autres critiques : Windows DNS Server RCE CVE-2026-122206 / -125604 / -142747 (Server 2016 → 2025) ; Windows OLE RCE CVE-2026-135353 (9.8) ; .NET Framework/ASP.NET RCE CVE-2026-142748 (9.8) ; Hyper-V CVE-2026-144371 (~9.0) ; LPD CVE-2026-129192. Zero-day publiquement divulguée (non exploitée) : Narrator, contournement de l'écran de verrouillage CVE-2026-135312 (6.8), Windows 11 et Server 2025. Mises à jour cumulatives : Serv…",
+      "source": "Microsoft (Patch Tuesday) — via JetPatch et SecurityOnline",
+      "date": "08/12/2026",
+      "url": "https://jetpatch.com/blog/patch-management/microsoft-december-2026-patch-tuesday/"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows (client et serveur)",
+      "criticality": "important",
+      "impact": "Une faille permet à un utilisateur ou à un programme déjà présent sur un poste ou un serveur Windows d'obtenir les droits d'administrateur ; elle est corrigée par les mises à jour Windows.",
+      "technical_detail": "CVE-2026-122184 — élévation de privilèges. Concernés (versions antérieures aux builds corrigés) : Windows 10 1809 (10.0.17763.9487), 21H2 (10.0.19044.7846), 22H2 (10.0.19045.7846) ; Windows 11 23H2 → 26H2 (de 10.0.22631.7711 à 10.0.28000.3501) ; Server 2019 (10.0.17763.9487), 2022 (10.0.20348.5870), 2025 (10.0.26100.33730), Server Core inclus. Exploitation : non précisée par le CERT-FR.",
+      "source": "CERT-FR (CERTFR-2026-AVI-1690)",
+      "date": "08/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Exchange Server",
+      "criticality": "important",
+      "impact": "Les serveurs Exchange installés en interne reçoivent un correctif contre deux failles permettant d'en prendre le contrôle à distance, mais la faille du webmail exploitée depuis le 6 décembre n'est toujours pas corrigée ; nos boîtes Microsoft 365 en ligne ne sont pas concernées.",
+      "technical_detail": "KB5133455 (Exchange Server Subscription Edition) corrige CVE-2026-118158 et CVE-2026-132575 (RCE, CVSS 9.8). CVE-2026-145693 (XSS Outlook on the web, CVSS 9.3, exploitée, ajout CISA KEV le 07/12 rapporté par JetPatch et SecurityOnline) : aucun correctif dans cette publication ; mitigation automatique via Exchange Emergency Mitigation Service (vérifier MitigationsApplied, certaines installations l'ont en liste de blocage) ou script EOMT. Exchange 2016/2019 (hors support) : pas de correctif prévu. Suite de l'alerte CERTFR-2026-ALE-019 du 07/12.",
+      "source": "Microsoft (Patch Tuesday) — via SecurityOnline et JetPatch",
+      "date": "08/12/2026",
+      "url": "https://securityonline.info/december-2026-patch-tuesday/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft Entra Connect Sync",
+      "criticality": "important",
+      "impact": "Une faille rendue publique permet à un pirate d'obtenir davantage de droits via l'outil qui synchronise les comptes de l'annuaire interne avec Microsoft 365 ; il faut garder cet outil à jour là où il est installé.",
+      "technical_detail": "CVE-2026-20961 — Microsoft Entra Connect Sync, élévation de privilèges, CVSS 7.2 (JetPatch ; non indiqué par SecurityOnline). Statut : publiquement divulguée, exploitation non signalée. Recommandation Microsoft relayée : maintenir Entra Connect à la dernière version.",
+      "source": "Microsoft (Patch Tuesday) — via JetPatch et SecurityOnline",
+      "date": "08/12/2026",
+      "url": "https://jetpatch.com/blog/patch-management/microsoft-december-2026-patch-tuesday/"
+    }
+  ]
+}

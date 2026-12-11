@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-10",
+  "page_date": "2026-12-10",
+  "items": [
+    {
+      "category": "reseau_securite",
+      "product": "FortiManager / FortiAnalyzer",
+      "criticality": "important",
+      "impact": "Une faille activement exploitée permet à un pirate de prendre le contrôle, sans mot de passe, des consoles Fortinet qui pilotent les firewalls (FortiManager / FortiAnalyzer) ; nos firewalls FortiGate eux-mêmes ne sont pas cités.",
+      "technical_detail": "CVE-2026-147577 — CWE-287, CVSS 9.6 (Fortinet ; 9.8 côté NVD). Exploitation confirmée par Fortinet sur FortiManager. Concernés : FortiManager, FortiAnalyzer et leurs versions Cloud 8.0.1 → 8.0.2 et 7.6.8 ; branches 7.4 et 7.2 non affectées. Corrigé en 8.0.3 et 7.6.9. IOC : IP 166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246 ; fichier /tmp/a_auth_keys.bak (diagnose system filesystem list tmp). Contournement : local-in policy / trusted hosts sur tous les admins, ou désactivation de l'interface HTTP/HTTPS d'administration. FortiOS/FortiGate non listés dans l'avis.",
+      "source": "FortiGuard PSIRT",
+      "date": "09/12/2026",
+      "url": "https://fortiguard.com/psirt/FG-IR-26-290"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS / ASP.NET .NET Framework)",
+      "criticality": "critique",
+      "impact": "Des pirates exploitent déjà une faille qui leur permet de prendre le contrôle à distance, sans mot de passe, de nos serveurs Windows qui hébergent des sites ou applications web : il faut installer tout de suite les mises à jour .NET de décembre sur ces serveurs.",
+      "technical_detail": "CVE-2026-142748 (« NemesIIS ») — ASP.NET sur .NET Framework, RCE non authentifiée, CVSS 9.8, exploitable en configuration par défaut selon K. Beaumont. PoC publics ; tentatives d'exploitation observées par le CERT-FR ; exploitation confirmée par le NCSC britannique (09/12) et la CISA (KEV 09/12). .NET Framework concernés : 3.5, 4.6.2 → 4.8.1 (corrigé par la mise à jour .NET Framework du 08/12). ASP.NET Core / .NET 5+ non concernés (Qualys). Server 2012/2012 R2 sans correctif selon Qualys ; Server 2008 hors support. Contournement VulnCheck (web.config) : <AppContextSwitchOverrides value=\"Switc…",
+      "source": "CERT-FR (alerte CERTFR-2026-ALE-020)",
+      "date": "09/12/2026",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows 10/11, Windows Server 2016/2019/2022",
+      "criticality": "important",
+      "impact": "Le CERT-FR confirme 14 failles Windows corrigées en décembre qui peuvent permettre de voler des données, de lancer un programme malveillant à distance ou d'obtenir les droits administrateur sur nos postes et serveurs : les mises à jour de décembre doivent être déployées partout.",
+      "technical_detail": "14 CVE dont CVE-2026-103566, -122202, -125516 → -125580. Risques : atteinte à la confidentialité, RCE, élévation de privilèges ; aucune exploitation mentionnée. Builds corrigés : Win10 1607 / Server 2016 10.0.14393.9782 ; Win10 1809 / Server 2019 10.0.17763.9623 ; Win10 21H2 19044.7940, 22H2 19045.7940 ; Win11 24H2 26100.10185, 25H2 26200.10185, 26H1 28000.3779, 26H2 26300.10185 ; Server 2022 20348.6016 ; Server 2025 26100.33917 ; OneDrive pour Windows 26.189.0928.0007. Windows Server 2008 non listé (hors support).",
+      "source": "CERT-FR (CERTFR-2026-AVI-1710)",
+      "date": "09/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft Office / Microsoft 365 Apps",
+      "criticality": "important",
+      "impact": "Une faille dans Office, sur PC comme sur Mac, peut permettre de lancer un programme malveillant ou de bloquer l'application ; elle est corrigée par la mise à jour Office de décembre.",
+      "technical_detail": "CVE-2026-131661 — RCE et déni de service à distance. Concernés : Microsoft 365 Apps for Enterprise (32/64 bits) ; Office 365 pour Mac et Office LTSC pour Mac 2021/2024 avant 16.118.26120614 ; Office LTSC 2021 avant 16.0.14334.21116 ; Office LTSC 2024 avant 16.0.17932.21216 ; Office Online Server avant 16.0.10417.20251. Exploitation : non mentionnée.",
+      "source": "CERT-FR (CERTFR-2026-AVI-1709)",
+      "date": "09/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/"
+    }
+  ]
+}

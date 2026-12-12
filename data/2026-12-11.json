@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-11",
+  "page_date": "2026-12-11",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS)",
+      "criticality": "critique",
+      "impact": "Un pirate peut contourner les protections d'accès de nos sites web hébergés sur Windows Server, sans mot de passe : il faut installer le correctif d'urgence du 10 décembre puis redémarrer.",
+      "technical_detail": "CVE-2026-105519 — IIS, faiblesse d'équivalence de chemin, CVSS 8.1, classée Critique par Microsoft. Exploitée et publiquement divulguée ; ajoutée au catalogue CISA KEV le 10/12 (échéance 13/12). Concerne les applis IIS utilisant l'authentification ASP.NET Forms avec restrictions d'accès par configuration. KB hors-bande : Server 2016 KB5143581, 2019 KB5143582, 2022 KB5143584, 2025 KB5143580 (hotpatch KB5143588). Redémarrage requis. Distinct de NemesIIS : la MàJ .NET du 08/12 ne corrige pas cette faille. Server 2008 non mentionné. Avis MSRC non consultable lors de la vérification (limite de req…",
+      "source": "Microsoft (via Tenable, Beazley Security)",
+      "date": "10/12/2026",
+      "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS / .NET Framework)",
+      "criticality": "critique",
+      "impact": "Plus de 3 000 serveurs web Windows ont déjà été piratés ; un serveur infecté avant la mise à jour reste compromis après, il faut donc aussi vérifier qu'aucun fichier malveillant n'y a été déposé.",
+      "technical_detail": "CVE-2026-142748 (ASP.NET / .NET Framework, déjà signalée le 10/12). Huntress : 3 247 serveurs touchés (~2 945 organisations) au 10/12 21:16 UTC. Webshells _vti_<6hex>.aspx dans aspnet_client, system_web, Config, App_Start — non supprimés par le patch ni le redémarrage IIS. Backdoor Python lancée depuis %TEMP%\\EdgeComponentStaging\\, persistance MicrosoftEdgeUpdate.cmd / tâche MicrosoftEdgeUpdateTask<4hex>. Recommandation : MàJ .NET du 08/12 + redémarrage, chasse aux webshells, rotation des machineKeys.",
+      "source": "Huntress",
+      "date": "10/12/2026",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+    },
+    {
+      "category": "reseau_securite",
+      "product": "FortiGate (FortiOS)",
+      "criticality": "important",
+      "impact": "Des failles peuvent couper le VPN de nos firewalls FortiGate ou permettre de détourner une session VPN : des mises à jour FortiOS sont à planifier.",
+      "technical_detail": "CERTFR-2026-AVI-1718, 17 CVE. FortiOS : 7.4 < 7.4.13, 7.6 < 7.6.9, 8.0 < 8.0.3 (certains correctifs 7.6.10 / 8.0.4 annoncés à venir). Côté FortiOS : FG-IR-26-287 (CVE-2026-142391, détournement de session portail SSL VPN, Medium), FG-IR-26-288 (CVE-2026-142392, DoS SSL VPN, Medium), FG-IR-26-289 (CVE-2026-144390, écriture hors limites capwap, Medium), FG-IR-26-291 (CVE-2026-149133, DoS iked, CVSS 7.5, FortiOS 8.0.0–8.0.3 seulement, IKE-over-TLS désactivé par défaut, fix 8.0.4 à venir). Aucune exploitation signalée pour FortiOS ; la seule CVE exploitée (CVE-2026-147577) concerne FortiManager/Fo…",
+      "source": "CERT-FR",
+      "date": "10/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/"
+    }
+  ]
+}

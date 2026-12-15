@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-14",
+  "page_date": "2026-12-14",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS / .NET)",
+      "criticality": "critique",
+      "impact": "Un pirate peut chiffrer les fichiers d'un serveur Windows non mis à jour en une seule requête et le rendre inutilisable (messagerie web comprise).",
+      "technical_detail": "CVE-2026-142748 (ASP.NET, CVSS 9.8). Rançongiciel « Sorry » (extension .sorry, note README.md avec contact qTox). Chaîne : segment d'URL cookieless /(X(A))/ → code VB.NET → loader en mémoire → MSBuild.exe, exécution en SYSTEM (pools Exchange en LocalSystem) ; arrêt des services SQL Server/MySQL. Pas de mouvement latéral ni d'exfiltration observés. Concerne .NET Framework 3.5, 4.6.2–4.7.2, 4.8, 4.8.1 sur Windows 10/11 et Windows Server 2016–2025. Correctif : MàJ .NET du 08/12 + redémarrage, rotation des machineKeys ASP.NET. IOC publiés sur la page.",
+      "source": "Palo Alto Networks Unit 42",
+      "date": "12/12/2026",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS / .NET)",
+      "criticality": "critique",
+      "impact": "Les vieux serveurs Windows qui ne reçoivent plus de mises à jour se font chiffrer : un serveur touché doit être reconstruit depuis une sauvegarde saine, pas simplement nettoyé.",
+      "technical_detail": "Mise à jour n°8 (12/12, chiffres à 13:33 UTC) : ≥ 3 395 serveurs, ~3 066 organisations. Rançongiciel (.sorry) dans un nombre limité d'incidents, sur des Windows Server 2012 R2 remis en service (aucun correctif prévu pour 2012/2012 R2). Mise à jour n°7 (11/12) : comptes admin cachés, WinRM/RDP activés, GodPotato, vol d'identifiants cloud et de machineKeys, ré-exploitation 5 à 15 min après remise en ligne sans patch, usage du framework ARTEX signalé par Microsoft. Recommandations : patch + redémarrage ou mise hors ligne, considérer tout serveur exposé non corrigé comme compromis, rotation des i…",
+      "source": "Huntress",
+      "date": "mises à jour du 11/…",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS)",
+      "criticality": "critique",
+      "impact": "Le correctif d'urgence IIS du 10 décembre ne protège pas contre NemesIIS : un serveur web Windows doit avoir reçu les deux mises à jour pour être protégé.",
+      "technical_detail": "⚠️ NON CONFIRMÉ — source unique. Mise à jour de l'article du 12/12 : la MàJ hors-bande pour CVE-2026-105519 (KB5143581 Srv2016, KB5143582 Srv2019, KB5143584 Srv2022, KB5143580 Srv2025) n'inclut pas les correctifs Patch Tuesday / .NET de CVE-2026-142748 (NemesIIS). Les deux doivent être installés. Avis MSRC non vérifié directement.",
+      "source": "BleepingComputer (citant Microsoft)",
+      "date": "12/12/2026",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows 10/11 & Windows Server",
+      "criticality": "important",
+      "impact": "Un utilisateur ou un programme malveillant déjà présent sur un PC ou un serveur Windows peut s'octroyer les droits administrateur.",
+      "technical_detail": "CERTFR-2026-AVI-1731 — CVE-2026-145711, CVE-2026-145712 (élévation de privilèges). Exploitation non mentionnée. Versions corrigées : Win10 1607 ≥ 10.0.14393.9782, 1809 ≥ 10.0.17763.9623, 21H2 ≥ 10.0.19044.7940, 22H2 ≥ 10.0.19045.7940 ; Win11 24H2 ≥ 10.0.26100.10185, 25H2 ≥ 10.0.26200.10185, 26H2 ≥ 10.0.26300.10185, 26H1 ≥ 10.0.28000.3779 ; Server 2016 ≥ 10.0.14393.9782, 2019 ≥ 10.0.17763.9623, 2022 ≥ 10.0.20348.6016, 2025 ≥ 10.0.26100.33917 ; Windows Admin Center ≥ 2.8.1.6.",
+      "source": "CERT-FR",
+      "date": "11/12/2026 (bulleti…",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows Server (contexte)",
+      "criticality": "info",
+      "impact": "Une administration française a été piratée via une faille Microsoft récente et a dû couper plusieurs services : la menace est concrète, y compris en France.",
+      "technical_detail": "Le ministère a annoncé le 12/12 une intrusion survenue dans la nuit du 9 au 10/12 par exploitation d'une « récente faille critique » dans une application Microsoft ; plusieurs services informatiques mis hors ligne par précaution. Faille exacte non confirmée officiellement (NemesIIS CVE-2026-142748 citée comme piste), ni vol de données, ni attribution. Lien vers un agrégateur citant BFMTV (12/12) et ZATAZ (13/12).",
+      "source": "Ministère de l'Économie (via BFMTV, ZATAZ)",
+      "date": "12/12/2026",
+      "url": "https://mallory.ai/stories/01a26a92-1cac-7846-af55-675d75b53a56"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 (AutoUpdate Mac, Exchange Online, Teams)",
+      "criticality": "important",
+      "impact": "Une faille dans l'outil qui met à jour Office sur Mac peut permettre à un programme malveillant d'obtenir plus de droits : il faut s'assurer qu'il est à jour sur nos Mac.",
+      "technical_detail": "CERTFR-2026-AVI-1732 — CVE-2026-139933, CVE-2026-145713 (élévation de privilèges, contournement de politique de sécurité). Microsoft AutoUpdate for Mac < 4.86, Microsoft Exchange Online (côté Microsoft), Teams SDK < 2.2.2. Bulletin ADV260002. Exploitation non mentionnée ; le CERT-FR ne précise pas quelle CVE touche quel produit.",
+      "source": "CERT-FR",
+      "date": "11/12/2026 (bulleti…",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-16",
+  "page_date": "2026-12-16",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS / ASP.NET)",
+      "criticality": "important",
+      "impact": "Un programme malveillant se propage tout seul d'un serveur web Windows non mis à jour à l'autre et en prend le contrôle, sans intervention humaine.",
+      "technical_detail": "CVE-2026-142748 « NemesIIS » (ASP.NET / .NET Framework sous IIS, CVSS 9.8, CISA KEV), corrigée par Microsoft le 08/12. ESET a identifié le 14/12 le ver « NemesIIS Autohunt » : scan aléatoire de plages /16 sur les ports 80/443, détection des hôtes IIS/ASP.NET, exploitation puis signalement. Charges observées (plusieurs acteurs) : Cobalt Strike, mineurs, voleurs d'identifiants, rançongiciels Mallox et Sorry ; un groupe crée un compte admin caché « nmsadm » et active RDP/WinRM. Les web shells qui lisent la MachineKey ASP.NET peuvent garder l'accès après correctif. Recommandations relayées : MàJ…",
+      "source": "The Hacker News (ESET)",
+      "date": "15/12/2026",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    },
+    {
+      "category": "systemes",
+      "product": "macOS (client)",
+      "criticality": "important",
+      "impact": "Apple corrige plus de 200 failles de sécurité sur les Mac récents, dont une qui permet à un fichier ZIP piégé de passer la protection anti-logiciel malveillant ; aucune mise à jour n'est publiée pour les Mac restés sur Sonoma ou plus ancien.",
+      "technical_detail": "Publiés le 14/12/2026 (non couverts dans le rapport du 15/12). Tahoe 26.7.4 : 205 CVE ; Sequoia 15.8.4 : 211 CVE (décompte presse). Exemples : CVE-2026-132289 (DesktopServices, contournement Gatekeeper via archive ZIP), CVE-2026-132429 (élévation de privilèges root via liens symboliques). Apple n'indique aucune exploitation active. Aussi publiés le 14/12 : iOS/iPadOS 27.3 et 26.7.4, Safari 27.3. Aucune entrée Sonoma, Ventura, Monterey, Big Sur, Mojave ni Catalina dans la liste Apple du 14/12.",
+      "source": "Apple Security Releases",
+      "date": "14/12/2026",
+      "url": "https://support.apple.com/en-us/150144"
+    },
+    {
+      "category": "systemes",
+      "product": "iOS (iPhone)",
+      "criticality": "info",
+      "impact": "Sur les iPhone passés en iOS 27.3, la fonction Relais privé iCloud peut de nouveau laisser apparaître la vraie adresse IP pendant la navigation.",
+      "technical_detail": "Régression via WebTransport signalée par des chercheurs dans iOS 27.3 ; bug initialement corrigé en août (iOS 26.6.1 / macOS 26.6.2). Pas de correctif Apple à la publication ; contournement cité : mode Isolement (Lockdown Mode), qui désactive WebTransport. Impact sur macOS non précisé. ⚠️ NON CONFIRMÉ — source unique (The Hacker News ; Apple n'a pas répondu à la publication).",
+      "source": "The Hacker News",
+      "date": "15/12/2026",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 / Azure",
+      "criticality": "info",
+      "impact": "Lundi après-midi, une partie des utilisateurs européens n'a pas pu accéder à Teams, SharePoint, OneDrive ni au centre d'administration Microsoft 365 pendant quelques heures.",
+      "technical_detail": "Incident MO1591835 déclaré le 14/12/2026 à 15:03 UTC. Cause identifiée par Microsoft : problème de routage Azure Front Door en West Europe ; rétablissement progressif après réacheminement du trafic. Survient après une panne Azure Storage (13-14/12). Rattrapage : non couvert dans le rapport du 15/12.",
+      "source": "Windows Report",
+      "date": "14/12/2026",
+      "url": "https://windowsreport.com/azure-is-down-again-in-latest-outage-alongside-microsoft-admin-center-and-365-apps-like-teams-onedrive-and-sharepoint/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "TeamViewer",
+      "criticality": "important",
+      "impact": "Sur Mac, une personne connectée à distance peut déposer des fichiers n'importe où sur le poste via le copier-coller ; sur Windows, un utilisateur peut devenir administrateur du PC. La version 15.85 corrige les deux.",
+      "technical_detail": "CVE-2026-146956 (CVSS 7.5) : mauvaise gestion des liens symboliques dans le transfert de fichiers par presse-papiers, macOS (Full Client, Host, QuickSupport < 15.85 ; legacy 14.7 et 13.2) — nécessite une session active, la synchro du presse-papiers et un collage par la victime. CVE-2026-146958 (CVSS 7.0) : dépassement de tas dans le pilote audio Windows, élévation locale vers SYSTEM (Full Client et Host 15.80 à < 15.85). Correctifs : 15.85 ; legacy macOS 14.7.48894 / 13.2.154033. Aucune exploitation connue selon TeamViewer.",
+      "source": "TeamViewer Security Bulletins",
+      "date": "15/12/2026",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1019/"
+    }
+  ]
+}

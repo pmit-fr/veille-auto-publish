@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-15",
+  "page_date": "2026-12-15",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS / ASP.NET)",
+      "criticality": "important",
+      "impact": "Une entreprise confirme que des pirates sont entrés dans ses serveurs web Windows grâce à deux failles déjà corrigées : tout serveur IIS non mis à jour reste une porte ouverte.",
+      "technical_detail": "CVE-2026-142748 « NemesIIS » (ASP.NET / .NET Framework 3.5 et 4.6.2→4.8.1, CVSS 9.8, CISA KEV) + CVE-2026-145705 « IIS2Bleed » (HTTP.sys, lecture hors limites, CVSS 7.5, peut divulguer web.config et machineKey). Corrigés le 08/12 (MàJ .NET + CU Windows), redémarrage requis ; rotation des machineKey conseillée. Déclaration d'Etherscan (14/12) : correctifs appliqués, clés et identifiants changés, enquête en cours. Exploitation réussie d'IIS2Bleed : ⚠️ NON CONFIRMÉ — source unique (déclaration Etherscan relayée par The Hacker News ; pas de confirmation Microsoft/CISA).",
+      "source": "The Hacker News",
+      "date": "14/12/2026",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows / multi-éditeurs (CERT-FR)",
+      "criticality": "info",
+      "impact": "Le CERT-FR récapitule les failles les plus dangereuses de la semaine passée : serveurs web Windows, Exchange et consoles Fortinet sont en tête de liste.",
+      "technical_detail": "Période 07→13/12/2026. Vulnérabilités exploitées citées : CVE-2026-142748 NemesIIS (AVI-1699), CVE-2026-105519 IIS hors bande (AVI-1722, redémarrage complet requis), CVE-2026-145693 Exchange SE OWA (AVI-1684, CVSS 9.3), CVE-2026-147577 FortiManager/FortiAnalyzer (ALE-021, AVI-1718, FG-IR-26-290). Aucun nouvel avis dans le périmètre.",
+      "source": "CERT-FR",
+      "date": "14/12/2026",
+      "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 / Exchange Online",
+      "criticality": "info",
+      "impact": "Des pirates ont pu envoyer, depuis Microsoft 365, de faux mails au nom de grandes marques (GitHub, Cisco, UBS…) qui passaient les contrôles anti-usurpation ; Microsoft a corrigé côté serveur, aucune action de notre part n'est indiquée.",
+      "technical_detail": "Campagne d'octobre à début décembre 2026 (Guardio, > 10 millions de mails estimés). Abus des connecteurs entrants Exchange Online / Enhanced Filtering for Connectors : SPF, DMARC et ARC validés chez le destinataire. Signalé à MSRC le 09/11, correctif déployé le 06/12, avis Microsoft ADV260002 publié le 10/12 ; Microsoft indique aucun accès non autorisé aux tenants clients. Articles The Hacker News et BleepingComputer du 14/12.",
+      "source": "The Hacker News / BleepingComputer",
+      "date": "14/12/2026",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    }
+  ]
+}

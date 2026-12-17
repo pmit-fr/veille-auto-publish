@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-17",
+  "page_date": "2026-12-17",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "Windows 11",
+      "criticality": "important",
+      "impact": "Sur certains PC Windows 11, le correctif de sécurité de décembre refuse de s'installer et reste bloqué ; Microsoft donne maintenant une méthode pour forcer la réparation, sinon ces postes restent sans les correctifs du mois.",
+      "technical_detail": "Problème connu « December 2026 security update might fail with error 0x800f081f », issu de KB5135566 (08/12/2026, builds 26100/26200/26300.10248 — Windows 11 24H2/25H2/26H2). Échec à l'installation (parfois à 99 %) sur les postes ayant déjà un correctif daté du 28/10/2026 ou plus récent. Statut passé à « Mitigated » le 16/12/2026 21:44 PT : réparation automatique déclenchée via Windows Update, sinon Paramètres > Système > Récupération > « Résoudre les problèmes à l'aide de Windows Update » > Réinstaller maintenant. Correctif définitif annoncé dans une prochaine mise à jour. Aucun Windows Serv…",
+      "source": "Microsoft Windows release health",
+      "date": "16/12/2026",
+      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+    },
+    {
+      "category": "reseau_securite",
+      "product": "Autres (Cisco ASA / FTD — hors parc)",
+      "criticality": "important",
+      "impact": "Des pirates prennent le contrôle à distance, sans mot de passe, des pare-feux Cisco dont le VPN est ouvert sur Internet. Nous n'avons pas de Cisco dans le parc : à vérifier seulement chez les clients qui en ont.",
+      "technical_detail": "CVE-2026-131524 (CVSS 10.0, CWE-122 dépassement de tas dans le serveur web VPN), avis Cisco cisco-sa-asaftd-vpn-rce-r4rHZ4QV publié le 15-16/12/2026. Vulnérable si SSL VPN ou IKEv2 Remote Access VPN avec client services activé. 133 versions ASA (dès 9.16.1) et 60 FTD (dès 7.0.0). Corrigé : ASA 9.20.4.54 / 9.22.3.50 / 9.24.10.3 ; FTD hotfix 7.4.12-HZ-3, 7.6.10-ES-1, 10.1.1-F-2/E-1 ; 9.18-, 9.23, FTD 7.2-, 7.7, 10.0 : migration. Pas de contournement. Exploitation connue de Cisco PSIRT depuis novembre ; ajoutée au catalogue CISA KEV. 4 autres failles SSL VPN corrigées (CVE-2026-131525/-131526/-1…",
+      "source": "The Hacker News (avis Cisco PSIRT)",
+      "date": "16/12/2026",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 Apps (Word, Excel, Outlook…)",
+      "criticality": "info",
+      "impact": "Word, Excel, PowerPoint et Outlook peuvent demander de se reconnecter à chaque réouverture ; Microsoft déploie la correction, qui devait atteindre tout le monde au 16/12.",
+      "technical_detail": "Incident MO1588495 (lié à MO1591178) confirmé le 14/12/2026 : erreur dans un composant d'authentification partagé introduite par une mise à jour côté service (pas une KB Windows). Versions citées : Microsoft 365 Apps 2608 à 2611. Builds corrigés : 2608 16.0.20326.20468, 2609 16.0.20430.20340, 2610 16.0.20527.20288, 2611 16.0.20625.20232, LTSC/Office 2024 16.0.17932.21222. Contournement cité : fermer Office puis supprimer uniquement les fichiers *.tmp de %LOCALAPPDATA%\\Microsoft\\OneAuth\\accounts. ⚠️ NON CONFIRMÉ — source unique (helpdeskgeek, citant le centre d'administration M365 et Microsoft…",
+      "source": "Help Desk Geek",
+      "date": "15/12/2026",
+      "url": "https://helpdeskgeek.com/microsoft-office-keeps-signing-out-windows-december-2026/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "GitLab",
+      "criticality": "info",
+      "impact": "Une image piégée envoyée sur un serveur GitLab non mis à jour peut permettre d'y exécuter du code malveillant.",
+      "technical_detail": "Critical Patch Release du 15/12/2026 pour GitLab CE/EE : CVE-2026-151084 (sévérité Critique) dans ExifTool 13.20 à < 13.68, qui évalue du code Perl contenu dans un objet JSON des métadonnées d'image lors de la copie de tags. Corrigé en 19.6.4 / 19.5.11 / 19.4.13 ; installations compilées : ExifTool ≥ 13.68. Aucune exploitation mentionnée. Repris par CERT-FR (CERTFR-2026-AVI-1738, 15/12).",
+      "source": "GitLab",
+      "date": "15/12/2026",
+      "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Redis (chaîne logicielle — hors parc)",
+      "criticality": "info",
+      "impact": "Des pirates ont détourné des comptes de développeurs Redis et ont pu approcher la clé qui sert à signer les paquets officiels ; rien n'indique pour l'instant que des paquets piégés aient été diffusés.",
+      "technical_detail": "CERTFR-2026-AVI-1740 publié le 16/12/2026. Selon le CISO Daily Briefing de la CSA (16/12) : comptes GitHub de deux ingénieurs Redis utilisés pour pousser des workflows CI volant des secrets ; la clé de signature de packages.redis.io était accessible, sa copie n'est pas confirmée. Aucune CVE. Redis n'est pas dans le parc.",
+      "source": "CERT-FR",
+      "date": "16/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis"
+    }
+  ]
+}

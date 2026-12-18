@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-18",
+  "page_date": "2026-12-18",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS)",
+      "criticality": "critique",
+      "impact": "Des pirates exploitent maintenant une faille de Windows qui leur permet de lire des données secrètes sur nos serveurs web Windows (IIS) non mis à jour, puis d'en prendre le contrôle à distance sans mot de passe.",
+      "technical_detail": "IIS2Bleed — CVE-2026-145705 (CVSS 7.5 selon Microsoft, lecture hors limites dans le pilote noyau HTTP.sys, requêtes HTTP/2 et HTTP/3 multi-plages ; HTTP/1.1 non concerné). Corrigée par les mises à jour Windows du 08/12/2026 (aussi incluses dans le correctif hors-bande du 10/12). Microsoft a mis à jour son avis le 16/12 (« reliable evidence » d'exploitation) et alerté publiquement le 17/12 ; ajoutée au catalogue CISA KEV le 17/12 (échéance fédérale 19/12). Fuite possible des machineKey ASP.NET, chaînes de connexion, contenus d'autres utilisateurs ; chaînable en RCE via ViewState. Mesures citée…",
+      "source": "BleepingComputer (avis Microsoft, CISA KEV)",
+      "date": "17/12/2026",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    },
+    {
+      "category": "systemes",
+      "product": "Windows Server (IIS)",
+      "criticality": "important",
+      "impact": "Le CERT-FR confirme qu'un programme pirate se propage tout seul d'un serveur web Windows non corrigé à l'autre, et publie un nouvel outil pour changer les clés secrètes des serveurs concernés.",
+      "technical_detail": "CERTFR-2026-ALE-020 « [MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS » (NemesIIS CVE-2026-142748, CVSS 9.8 ; CVE-2026-105519 IIS), mise à jour du 17/12/2026 : présence d'un ver (décrit par ESET le 14/12 sous le nom « NemesIIS Autohunt ») et nouveau script PowerShell de génération de nouvelles machine keys. Rappels de l'alerte : correctif .NET du 08/12 + correctif Windows hors-bande du 10/12, redémarrage requis pour que correctif et rotation des clés prennent effet. Alerte toujours « en cours ». L'alerte ne mentionne pas IIS2Bleed (CVE-2026-145705).",
+      "source": "CERT-FR",
+      "date": "17/12/2026",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/"
+    },
+    {
+      "category": "reseau_securite",
+      "product": "Autres (Cisco ASA / FTD — hors parc)",
+      "criticality": "info",
+      "impact": "Le CERT-FR lance une alerte officielle sur la faille du VPN des pare-feux Cisco déjà exploitée par des pirates. Pas de Cisco dans notre parc : à vérifier seulement chez les clients qui en ont.",
+      "technical_detail": "CERTFR-2026-ALE-023 (17/12/2026) — CVE-2026-131524, serveur web VPN de Cisco Secure Firewall ASA et FTD (vulnérable si SSL VPN ou IKEv2 Remote Access VPN avec client services). DoS ou exécution de code à distance en root. Exploitation active selon Cisco (connue depuis novembre 2026). Versions corrigées ASA 9.16.4.103, 9.18.4.94, 9.20.4.49, 9.22.3.26, 9.23.1.47, 9.24.1.26 ; FTD 7.2.12, 7.4.8, 7.6.6, 7.7.13, 10.0.2, 10.1.0. FMC non affecté. Autres failles Cisco dans CERTFR-2026-AVI-1742.",
+      "source": "CERT-FR",
+      "date": "17/12/2026",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "CERT-FR (sources de veille)",
+      "criticality": "info",
+      "impact": "Le CERT-FR publiera désormais moins d'avis, réservés aux failles les plus risquées, et arrête son bulletin hebdomadaire : la veille devra s'appuyer davantage sur les avis des éditeurs.",
+      "technical_detail": "CERTFR-2026-ACT-053 « Évolution des publications vulnérabilités du CERT FR » (17/12/2026). À partir du 17/12, déploiement progressif : avis limités aux vulnérabilités jugées à risque significatif (exploitation, CVSS, exposition/diffusion du produit) ; avis enrichis (produits, métriques, première exploitation connue, remédiation, contournements, indicateurs) et mis à jour plus souvent ; nouveaux champs JSON dans les prochains mois ; fin des bulletins d'actualité hebdomadaires ; suppression des publications de plus de 3 ans. Motif cité : nombre de CVE publiées au T3 2026 trois fois supérieur à…",
+      "source": "CERT-FR",
+      "date": "17/12/2026",
+      "url": "https://cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/"
+    }
+  ]
+}

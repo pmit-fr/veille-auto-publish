@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-21",
+  "page_date": "2026-12-21",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "macOS",
+      "criticality": "important",
+      "impact": "Une application malveillante sur un Mac non mis à jour peut accéder aux mots de passe enregistrés dans le trousseau ; la correction est incluse dans les mises à jour macOS du 14 décembre.",
+      "technical_detail": "CVE-2026-114016 — composant « Storage » selon Apple (« An app may be able to access user-sensitive data », problème de permissions corrigé par des restrictions supplémentaires). Détaillée par le chercheur Nicolas Seriot : accès à la clé maîtresse du trousseau sans les identifiants normalement requis (Macworld, 18/12/2026). Corrigée dans macOS Tahoe 26.7.4 et Sequoia 15.8.4 (publiés le 14/12/2026) et macOS 27.3. Aucune exploitation signalée par Apple. Sonoma, Ventura, Monterey et versions antérieures : non mentionnées dans les sources consultées. CVSS non disponible.",
+      "source": "Macworld (bulletin Apple vérifié)",
+      "date": "18/12/2026",
+      "url": "https://macworld.com/article/3317510/macos-27-3-update-includes-fix-for-scary-keychain-master-key-vulnerability.html"
+    },
+    {
+      "category": "autres_outils",
+      "product": "1Password",
+      "criticality": "important",
+      "impact": "Des pirates ont volé en novembre les noms, e-mails et identifiants de comptes de clients 1Password (serveurs américains) ; les coffres de mots de passe ne sont pas touchés, mais il faut se méfier des faux e-mails « sécurisez votre compte ».",
+      "technical_detail": "Analyse de cause publiée par 1Password le 17/12/2026 : un développeur contacté par un faux recruteur sur LinkedIn a exécuté un test de code piégé ; vol d'un jeton GitHub, téléchargement de code source puis de données clients (17-19/11), code malveillant déployé sur un service backend. Données volées : noms, e-mails, identifiants de compte/utilisateur, paramètres SRP, jetons d'invitation, de provisionnement et de récupération de compte, métadonnées. Coffres chiffrés non accédés selon 1Password. Seul l'environnement US (1Password.com) est concerné ; 1Password.ca et 1Password.eu non affectés. Re…",
+      "source": "BleepingComputer (rapport 1Password)",
+      "date": "18/12/2026",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "category": "reseau_securite",
+      "product": "Autres (SonicWall SMA 1000 — hors parc)",
+      "criticality": "info",
+      "impact": "Le CERT-FR alerte sur une faille qui permet de prendre la main sur les boîtiers d'accès à distance SonicWall sans mot de passe. Pas de SonicWall dans notre parc : à vérifier seulement chez les clients qui en ont.",
+      "technical_detail": "CERTFR-2026-ALE-024 (18/12/2026) — CVE-2026-152654 : contournement d'authentification sur l'API REST de la console de gestion de SonicWall Secure Mobile Access 1000 (modèles 6210, 7210, 8200v), firmware 12.4.x antérieur à 12.4.3-04052 (avis éditeur SNWLID-2026-0024 du 17/12). Lecture/modification de la configuration, prise de contrôle possible du système si SSH accessible. Tentatives d'exploitation suspectées selon l'éditeur. Recommandations : appliquer le correctif, ne jamais exposer l'interface d'administration à Internet, filtrer TCP 22 en amont, rechercher des signes de compromission.",
+      "source": "CERT-FR",
+      "date": "18/12/2026",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/"
+    }
+  ]
+}

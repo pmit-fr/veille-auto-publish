@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-22",
+  "page_date": "2026-12-22",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "macOS",
+      "criticality": "important",
+      "impact": "Un pirate présent sur le même réseau (Wi-Fi public, par exemple) peut intercepter les échanges d'un Mac non mis à jour, même quand la connexion semble sécurisée.",
+      "technical_detail": "CVE-2026-114015 — composant boringssl, défaut de validation de certificat (CVSS 8.1 selon des sources tierces, non indiqué par Apple). Exige une position privilégiée sur le réseau. Corrigée le 21/12/2026 dans macOS Tahoe 26.7.5, Sequoia 15.8.5, Sonoma 14.8.10 et Golden Gate 27.3.1 ; Safari 27.3.1 est aussi disponible pour Sequoia et Tahoe. Apple ne mentionne aucune exploitation. Aucune mise à jour listée ce jour pour Ventura, Monterey, Big Sur, Catalina et Mojave. Une preuve de concept circulerait (⚠️ NON CONFIRMÉ).",
+      "source": "Apple (bulletin de sécurité)",
+      "date": "21/12/2026",
+      "url": "https://support.apple.com/en-us/150286"
+    },
+    {
+      "category": "systemes",
+      "product": "iPhone / iPad (iOS, iPadOS)",
+      "criticality": "important",
+      "impact": "Un fichier piégé peut donner accès à un iPhone ou un iPad ; Apple signale que la faille aurait déjà servi contre des personnes précises, il faut donc installer la mise à jour.",
+      "technical_detail": "CVE-2026-145459 — composant MobileBackup : exécution de code via une base SQLite forgée (CVSS 7.0 selon des sources tierces). Selon Apple, « may have been exploited » dans une attaque extrêmement sophistiquée visant des individus ciblés, sur des versions antérieures à iOS 27.3. Corrigée dans iOS / iPadOS 27.3.1 (21/12/2026), avec CVE-2026-114015 (boringssl) et CVE-2026-145443 (WebKit, adresse IP visible malgré le Relais privé). iOS / iPadOS 18.7.13 corrige uniquement CVE-2026-114015.",
+      "source": "Apple (bulletin de sécurité)",
+      "date": "21/12/2026",
+      "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+      "category": "autres_outils",
+      "product": "NAS Synology",
+      "criticality": "important",
+      "impact": "Un pirate peut accéder aux données de certains sites web hébergés sur un NAS Synology ; seuls les NAS où PHP est installé sont concernés, et la mise à jour est disponible.",
+      "technical_detail": "Synology-SA-26:25 (sévérité Important, statut Resolved). Versions corrigées : PHP 8.2.37-0173 (DSM 7.2+) ou 8.2.37-0136 (DSM Enterprise 1.0+), PHP 8.3.38-0053, PHP 8.4.29-0053. CVE-2026-151070 (CVSS 9.1) : injection SQL si la connexion MySQL utilise le jeu de caractères gb18030 ; contournement : ne pas l'utiliser. CVE-2026-128988, CVE-2026-150630, CVE-2026-150691 et CVE-2026-151113 (CVSS 8.1) : non exploitables sur ses produits selon Synology. Hyper Backup, Glacier Backup et Mail Station non affectés.",
+      "source": "Synology (avis de sécurité)",
+      "date": "22/12/2026",
+      "url": "https://www.synology.com/en-us/security/advisory/Synology_SA_26_25"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Menace générale (CERT-FR)",
+      "criticality": "info",
+      "impact": "Des outils d'intelligence artificielle permettent à des personnes peu expérimentées de pirater très vite tout système vulnérable visible sur Internet ; le CERT-FR demande d'appliquer sans délai les mesures de protection de base.",
+      "technical_detail": "CERTFR-2026-CTI-011 — « Menace associée aux environnements agentiques offensifs et recommandations », version initiale du 21/12/2026. Le rapport décrit une hausse en 2026 des compromissions de masse facilitées par des plateformes de test d'intrusion fondées sur l'IA agentique (intrusion et déplacement latéral rapides). Appel du C4 à réduire l'exposition des systèmes. Résumé en ligne consulté ; rapport PDF complet non lu.",
+      "source": "CERT-FR",
+      "date": "21/12/2026",
+      "url": "https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-23",
+  "page_date": "2026-12-23",
+  "items": [
+    {
+      "category": "reseau_securite",
+      "product": "Switch / réseau (Ubiquiti UniFi)",
+      "criticality": "info",
+      "impact": "Une personne qui a déjà un accès administrateur, ou qui peut toucher l'appareil, peut prendre le contrôle complet d'un routeur mobile UniFi ; les autres équipements UniFi, dont les switchs, ne sont pas cités.",
+      "technical_detail": "Security Advisory Bulletin 074 (21/12/2026). UniFi Mobile Routers (UMR, UMR-Ultra, UMR-Industrial) en version 1.17.17 et antérieures ; corrigé en 1.17.18. CVE-2026-156816 à CVE-2026-156819 : injection de commandes, privilèges élevés requis (CVSS 7.2). CVE-2026-156820 : authentification manquante, accès physique requis (6.8). CVE-2026-156821 : débordement de pile (6.6). Détail lu via un relais du bulletin, la page Ubiquiti ne s'étant pas affichée.",
+      "source": "Ubiquiti (Security Advisory Bulletin 074)",
+      "date": "21/12/2026",
+      "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-074/54fce862-9199-4e30-aa8d-25099f0073e8"
+    },
+    {
+      "category": "systemes",
+      "product": "iPhone / iPad (iOS, iPadOS)",
+      "criticality": "important",
+      "impact": "Des pirates ont déjà utilisé cette faille pour s'introduire dans des iPhone ou des iPad ; il faut installer la mise à jour 27.3.1 sans attendre.",
+      "technical_detail": "CVE-2026-145459 (MobileBackup, exécution de code via une base SQLite forgée, CVSS 7.0). Nouveau depuis hier : ajout au catalogue CISA KEV le 22/12/2026 et avis CERTFR-2026-AVI-1748 du 22/12, qui indique une exploitation. Selon Apple, attaque extrêmement sophistiquée visant des individus ciblés, sur des versions antérieures à iOS 27.3. Corrigée dans iOS / iPadOS 27.3.1 (21/12), avec CVE-2026-114015 (boringssl, CVSS 8.1). CVE-2026-145459 n'est pas listée dans le bulletin de macOS Tahoe 26.7.5.",
+      "source": "CERT-FR (CERTFR-2026-AVI-1748)",
+      "date": "22/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Outlook (nouvelle version Windows)",
+      "criticality": "important",
+      "impact": "Certains utilisateurs du nouvel Outlook ne peuvent plus ouvrir les pièces jointes de leurs mails ; Microsoft a déployé une correction, et fermer puis rouvrir Outlook plusieurs fois permet de la récupérer.",
+      "technical_detail": "Incident EX1601679, début le 21/12/2026 à 12:30 UTC. Application de bureau « nouvel Outlook » : ouverture impossible ou option « Ouvrir » absente. Cause : un indicateur de fonctionnalité (feature flag). Correctif entièrement déployé selon Microsoft le 22/12 à 04:15 UTC ; incident encore ouvert au dernier relevé consulté (22/12, 14:17 UTC). Contournement : aperçu ou « Enregistrer sous ». Messages Microsoft lus via le relais public de l'université de Pennsylvanie.",
+      "source": "Microsoft 365 Service Health (relais UPenn)",
+      "date": "22/12/2026",
+      "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 Apps / Office",
+      "criticality": "info",
+      "impact": "Sur certains PC, Word, Excel ou Outlook redemandent de se connecter à chaque ouverture ; Microsoft déploie une correction supplémentaire, sans date de fin annoncée.",
+      "technical_detail": "Incident MO1588495, ouvert depuis le 11/12/2026, mis à jour le 22/12 à 00:43 UTC. Windows uniquement, Microsoft 365 Apps et Office 2024. Cause préliminaire : composant d'authentification partagé modifié par une mise à jour récente. Correctif présent dans les versions 2608 à 2611 et Office LTSC 2024 ; les versions 2609 et 2610 peuvent demander une mise à jour manuelle via Configuration Manager. Messages Microsoft lus via le relais de l'université de Pennsylvanie.",
+      "source": "Microsoft 365 Service Health (relais UPenn)",
+      "date": "22/12/2026",
+      "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 / Entra ID",
+      "criticality": "info",
+      "impact": "En Australie, des pirates sont passés par un revendeur Microsoft pour entrer dans les comptes Microsoft 365 de plusieurs entreprises clientes ; aucun lien avec notre parc n'est signalé.",
+      "technical_detail": "Dicker Data (distributeur australien) : accès non autorisé à ses environnements Microsoft CSP les 19 et 20/12/2026. 62 tenants gérés par 53 partenaires visés, plusieurs atteints ; aucune preuve de vol de données à ce stade. Identifiants volés, MFA contournée par Temporary Access Pass, puis usage de l'administration déléguée pour créer des comptes, attribuer des rôles et réinitialiser des mots de passe. Dicker Data conseille à ses partenaires de contrôler comptes, rôles d'administration et applications enregistrées.",
+      "source": "BleepingComputer",
+      "date": "22/12/2026",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "1Password (extension navigateur)",
+      "criticality": "important",
+      "impact": "Un site web piégé peut deviner les adresses e-mail enregistrées dans 1Password quand le coffre est ouvert ; les mots de passe ne sont pas cités parmi les données exposées. Mettre l'extension à jour et désactiver un réglage bloque la fuite.",
+      "technical_detail": "« 1Leak », publié par Terra le 17/12/2026, absent de nos rapports précédents. Canal auxiliaire : mesure de la hauteur du menu de remplissage automatique (testé sur l'extension 8.12.41.1). Chiffres de cartes corrigés en 8.12.48.25, noms en 8.12.50.20. E-mails toujours exposés par défaut : Réglages > Remplissage automatique et enregistrement > Suggestions, désactiver « Show emails and usernames in autofill suggestions ». Aucune attaque signalée. ⚠️ NON CONFIRMÉ, source unique : BleepingComputer n'a pas réussi à reproduire la fuite.",
+      "source": "Terra Security",
+      "date": "17/12/2026",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    }
+  ]
+}

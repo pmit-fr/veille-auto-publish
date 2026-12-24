@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-24",
+  "page_date": "2026-12-24",
+  "items": [
+    {
+      "category": "reseau_securite",
+      "product": "Fortinet (FortiManager, FortiAnalyzer, FortiWeb)",
+      "criticality": "info",
+      "impact": "Des pirates s'attaquent en ce moment à des outils Fortinet qui servent à administrer les pare-feux et à protéger les sites web ; les pare-feux FortiGate ne sont pas cités pour ces deux failles.",
+      "technical_detail": "Rapport InfraTrust de décembre (Eclypsium), relayé le 23/12/2026. CVE-2026-147577 : contournement d'authentification sur FortiManager et FortiAnalyzer, exploitée (FG-IR-26-290, alerte CERTFR-2026-ALE-021 du 09/12). CVE-2026-142383 : traversée de répertoire sur FortiWeb, exploitée pour créer de faux comptes administrateur. Les deux failles étaient déjà connues et corrigées. Recommandations du rapport : retirer les interfaces d'administration d'Internet, chercher des comptes non autorisés même après correctif, renouveler les identifiants stockés sur un équipement suspect.",
+      "source": "BleepingComputer (rapport Eclypsium InfraTrust)",
+      "date": "23/12/2026",
+      "url": "https://bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 / Entra ID",
+      "criticality": "important",
+      "impact": "Des pirates peuvent lire les boîtes mail d'entreprises qui avaient relié l'outil de support Ivanti à leur Microsoft 365 ; sans ce lien avec Ivanti, aucune exposition n'est décrite.",
+      "technical_detail": "Campagne Storm-3429, blog Microsoft Security daté du 22/12/2026. Une base d'identifiants d'Ivanti ITSM (cloud) a été consultée ; Ivanti a suspendu ce service. Connexions en tant que « service principals » avec les secrets volés, donc sans compte utilisateur ni MFA ; première connexion réussie observée le 18/12 à 08:13 UTC. Ensuite : reconnaissance via Microsoft Graph, ajout de secrets et certificats à d'autres applications, recherche dans les boîtes mail. Microsoft conseille aux organisations concernées de contrôler les connexions et journaux Entra depuis le 17/12, de désactiver les applicati…",
+      "source": "Microsoft Security Blog",
+      "date": "22/12/2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "SharePoint Online",
+      "criticality": "important",
+      "impact": "Certains utilisateurs ne peuvent plus rien rechercher dans SharePoint, la page de résultats reste bloquée sur le chargement ; Microsoft est en train d'annuler la modification en cause.",
+      "technical_detail": "Incident SP1603643, début le 22/12/2026 à 23:53 UTC, encore ouvert au dernier relevé consulté (23/12 à 23:06 UTC ; dernier message Microsoft à 03:06 UTC). Cause : une version récente a introduit une régression dans le traitement des requêtes de recherche. Déploiement suspendu, retour arrière en cours. Contournement dans certains cas : rechercher depuis Copilot ou une autre application Office. Messages Microsoft lus via le relais public de l'université de Pennsylvanie.",
+      "source": "Microsoft 365 Service Health (relais UPenn)",
+      "date": "23/12/2026",
+      "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Nouvel Outlook",
+      "criticality": "info",
+      "impact": "Quelques utilisateurs du nouvel Outlook peuvent encore ne pas réussir à ouvrir une pièce jointe ; fermer puis rouvrir Outlook plusieurs fois, ou enregistrer le fichier, permet d'y accéder.",
+      "technical_detail": "Suite de l'incident EX1601679 (rapport d'hier). Correctif déployé le 22/12 ; Microsoft indique le 22/12 à 17:53 UTC que beaucoup d'utilisateurs touchés sont rétablis. Dernier message le 23/12 à 18:40 UTC : surveillance en cours, incident toujours ouvert, prochain point le 24/12 à 19:30 UTC. Contournement : aperçu ou « Enregistrer sous ». Messages Microsoft lus via le relais de l'université de Pennsylvanie.",
+      "source": "Microsoft 365 Service Health (relais UPenn)",
+      "date": "23/12/2026",
+      "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "Microsoft 365 Apps / Office",
+      "criticality": "info",
+      "impact": "Les PC où Word, Excel ou Outlook redemandaient sans cesse de se connecter doivent recevoir la dernière mise à jour d'Office ; il faudra ensuite se reconnecter une dernière fois.",
+      "technical_detail": "Suite de l'incident MO1588495 (rapport d'hier), message du 23/12/2026 à 00:59 UTC : les signaux relevés montrent que le correctif supplémentaire résout le problème. Exemples de versions corrigées : 2611 build 16.0.20625.20232, Office 2024 build 16.0.17932.21222. Certaines versions demandent une mise à jour manuelle via Configuration Manager. Incident encore ouvert. Messages Microsoft lus via le relais de l'université de Pennsylvanie.",
+      "source": "Microsoft 365 Service Health (relais UPenn)",
+      "date": "23/12/2026",
+      "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-25",
+  "page_date": "2026-12-25",
+  "items": [
+    {
+      "category": "systemes",
+      "product": "iPhone / iPad (iOS)",
+      "criticality": "important",
+      "impact": "Un pirate situé à proximité peut faire ouvrir un fichier à un iPhone sans que son propriétaire touche l'écran ; la dernière mise à jour bloque la méthode présentée, et aucune attaque réelle n'est signalée.",
+      "technical_detail": "Recherche de Calif publiée le 24/12/2026, relayée par The Hacker News le 25/12. CVE-2026-114015 (vérification de certificat, BoringSSL d'Apple, CVSS 8.1), corrigée le 21/12 dans iOS 27.3.1 et iOS / iPadOS 18.7.13. Démonstration sur iPhone 18 Pro (iOS 27.3) avec AirDrop réglé sur « Contacts uniquement ». La prise de contrôle complète utilise trois autres failles non publiées et n'a pas été vérifiée par un tiers. Selon Calif, deux autres voies restent possibles en 27.3.1 : des identifiants AirDrop volés sur un appareil déjà piraté du même compte, et un second défaut en cours de signalement à Ap…",
+      "source": "Calif / The Hacker News",
+      "date": "24/12/2026",
+      "url": "https://calif.io/research/airdrop"
+    },
+    {
+      "category": "cloud_m365",
+      "product": "SharePoint Online",
+      "criticality": "info",
+      "impact": "La recherche dans SharePoint fonctionne à nouveau ; si une page reste bloquée, vider le cache du navigateur peut être nécessaire.",
+      "technical_detail": "Suite de l'incident SP1603643 (rapport d'hier) : statut « service rétabli », message Microsoft du 24/12/2026 à 04:48 UTC. Cause : une version récente défectueuse, annulée par Microsoft. Messages lus via le relais public de l'université de Pennsylvanie.",
+      "source": "Microsoft 365 Service Health (relais UPenn)",
+      "date": "24/12/2026",
+      "url": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html"
+    },
+    {
+      "category": "autres_outils",
+      "product": "TeamViewer",
+      "criticality": "important",
+      "impact": "Une personne ayant déjà un accès limité à un ordinateur peut en prendre le contrôle complet via TeamViewer ; une mise à jour corrige le problème.",
+      "technical_detail": "Bulletin TV-2026-1020 du 22/12/2026 (rattrapage : absent des rapports précédents). CVE-2026-154958 (Windows, CVSS 7.0) : signature de crashpad_handler.exe non vérifiée, exploitable si TeamViewer est installé dans un dossier personnalisé modifiable par l'attaquant. CVE-2026-154959 (Linux, CVSS 7.8) : passage en root via le service teamviewerd. Full Client et Host avant 15.85.6. Corrigé en 15.85.6 ; anciennes branches : 15.64.14 (Windows 7/8), 14.7.48901 et 13.2.154041 (Linux). macOS n'est pas mentionné. Aucune exploitation connue de TeamViewer.",
+      "source": "TeamViewer, TV-2026-1020",
+      "date": "22/12/2026",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "PaperCut NG/MF",
+      "criticality": "important",
+      "impact": "Des pirates attaquent en ce moment les serveurs d'impression PaperCut accessibles depuis Internet, et le correctif n'est attendu que le 29 décembre ; PaperCut ne figure pas dans la liste du parc.",
+      "technical_detail": "Alerte CERTFR-2026-ALE-025 du 24/12/2026. PaperCut MF et NG : versions 24 et antérieures, 25.0.x avant 25.0.15, 26.0.x avant 26.0.8. Les versions 26.0.7 et 25.0.14 ne contiennent pas tous les correctifs. Exploitations ciblées observées ; CVE et CVSS non publiés. Correctifs 26.0.8 et 25.0.15 prévus le 29/12. En attendant, le CERT-FR demande de bloquer tout accès entrant depuis Internet, reverse proxy compris, et de rechercher des traces de compromission (comptes inconnus, fichiers inconnus dans server/lib-ext, server.log absent ou modifié). Non concernés : Hive, Pocket, Mobility Print, Print D…",
+      "source": "CERT-FR, ALE-025",
+      "date": "24/12/2026",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
+    },
+    {
+      "category": "autres_outils",
+      "product": "Apache Tomcat",
+      "criticality": "info",
+      "impact": "Un pirate peut contourner les protections de certains sites web fonctionnant avec Tomcat ; ce logiciel ne figure pas dans la liste du parc.",
+      "technical_detail": "Avis CERTFR-2026-AVI-1753 du 24/12/2026. CVE-2026-138046, CVSS 9.8. Requêtes WebDAV PUT/DELETE/PROPPATCH avec une barre oblique finale. Le CERT-FR signale une preuve de concept publique depuis le 23/12. Corrigé en 9.0.125, 10.1.63 et 11.0.30. Aucune exploitation signalée dans les sources consultées.",
+      "source": "CERT-FR, AVI-1753",
+      "date": "24/12/2026",
+      "url": "https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/"
+    }
+  ]
+}
